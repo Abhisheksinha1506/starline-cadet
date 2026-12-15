@@ -3,7 +3,6 @@
 (function () {
   const canvas = document.getElementById('game');
   const ctx = canvas.getContext('2d');
-  canvas.width = DATA.world.W; canvas.height = DATA.world.H;
   const s = SIM.create();
   s.sel = 0;
   const keys = {};
@@ -28,9 +27,8 @@
   });
   addEventListener('keyup', e => { keys[e.key.toLowerCase()] = false; });
   canvas.addEventListener('mousemove', e => {
-    const r = canvas.getBoundingClientRect();
-    input.mx = (e.clientX - r.left) * (DATA.world.W / r.width);
-    input.my = (e.clientY - r.top) * (DATA.world.H / r.height);
+    const at = RENDER.toWorld(e.clientX, e.clientY);
+    input.mx = at.x; input.my = at.y;
   });
   addEventListener('mousedown', () => { input.fire = true; });
   addEventListener('mouseup', () => { input.fire = false; });

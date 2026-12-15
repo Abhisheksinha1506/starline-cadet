@@ -1,3 +1,2 @@
-body{margin:0;background:#02040a;display:flex;justify-content:center;align-items:center;min-height:100vh;font-family:'Courier New',monospace}
-#wrap{text-align:center}canvas{background:#05070f;border:1px solid #22304a;image-rendering:pixelated;max-width:96vw;max-height:92vh}
-#hint{color:#5a7194;font-size:12px;margin-top:8px}
+html,body{margin:0;height:100%;background:#0a1640;overflow:hidden}
+canvas{display:block;width:100vw;height:100vh}
