@@ -8,6 +8,9 @@ Start as a flight cadet, earn promotions and better ships, and bring down a capi
 
 **Play it:** https://starline-cadet.vercel.app
 
+
+![starline-cadet Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Promotion ladder** — Pilot → Flight Leader → Squadron
